@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-image: url("widget windowt.png");
+            background-size: cover;
+            image-rendering: pixelated;
+            font-family: "VT323", cursive;
+            font-size: 14px;
+            color: #3B1A08;
+        }
+        .header{
+            position: relative;
+            width: 260px;
+            height: 30px;
+            margin-top: 25px;
+        }
+        .header img {
+            width: 260px;
+            height: 30px;
+            image-rendering: pixelated;
+        }
+        .header h2 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .summary-wrapper{
+            position: relative;
+            width: 240px;
+            height: 24px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .summary-wrapper img {
+            width: 240px;
+            height: 24px;
+            image-rendering: pixelated;
+        }
+        .summary-wrapper p {
+            position: absolute;
+            top: 0;
+            left: 0;
+            margin: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        section{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        form{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 0.7rem;
+            width: 260px;
+        }
+        .label-wrapper{
+            position: relative;
+            width: 80px;
+            height: 24px;
+        }
+        .label-wrapper img {
+            width: 80px;
+            height: 24px;
+            image-rendering: pixelated;
+            margin-left: 10px;
+        }
+        .label-wrapper label {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            margin-left: 13px;
+        }
+        .input-wrapper{
+            position: relative;
+            width: 120px;
+            height: 24px;
+        }
+        .input-wrapper img {
+            width: 150px;
+            height: 24px;
+            image-rendering: pixelated;
+        }
+        .input-wrapper input {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-family: "VT323", cursive;
+            font-size: 14px;
+            color: #3B1A08;
+            padding: 0 5px;
+            box-sizing: border-box;
+        }
+        .button-wrapper{
+            position: relative;
+            width: 40px;
+            height: 24px;
+        }
+        .button-wrapper img {
+            width: 40px;
+            height: 24px;
+            image-rendering: pixelated;
+        }
+        .button-wrapper button {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-family: "VT323", cursive;
+            font-size: 14px;
+            color: #3B1A08;
+            cursor: pointer;
+        }
+        ul{
+            list-style: none;
+            padding: 0;
+            width: 260px;
+        }
+        .li-wrapper{
+            position: relative;
+            width: 260px;
+            height: 24px;
+            margin-bottom: 5px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            gap: 2px;
+        }
+        .li-wrapper img.li-bg{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            image-rendering: pixelated;
+        }
+        .li-number{
+            position: relative;
+            width: 24px;
+            height: 24px;
+            flex-shrink: 0;
+        }
+        .li-number img {
+            width: 24px;
+            height: 24px;
+            image-rendering: pixelated;
+        }
+        .li-number span {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .li-text{
+            position: relative;
+            flex: 1;
+            height: 24px;
+        }
+        .li-text img {
+            width: 100%;
+            height: 24px;
+            image-rendering: pixelated;
+        }
+        .li-text span {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            padding: 0 5px;
+            box-sizing: border-box;
+        }
+        .li-remove{
+            position: relative;
+            width: 60px;
+            height: 24px;
+            flex-shrink: 0;
+        }
+        .li-remove img {
+            width: 60px;
+            height: 24px;
+            image-rendering: pixelated;
+        }
+        .li-remove button {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-family: "VT323", cursive;
+            font-size: 14px;
+            color: #3B1A08;
+            cursor: pointer;
+            -webkit-app-region: no-drag;
+        }
+        button,input{
+            -webkit-app-region: no-drag;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <div class="header">
+            <img src="./1.png" alt="Header Image">
+            <h2 style="-webkit-app-region: drag">To-do List</h2>
+        </div>
+        <div class="summary-wrapper">
+            <img src="./5.png" alt="Summary Image">
+            <p class="summary"></p>
+        </div>
+        <form action="">
+            <div class="label-wrapper">
+                <img src="./2.png" alt="Label Image">
+                <label for="itemContent">Add items</label>
+            </div>
+            <div class="input-wrapper">
+                <img src="./3.png" alt="Input Image">
+                <input type="text" name="itemContent" id="itemContent">
+            </div>
+            <div class="button-wrapper">
+                <img src="./4.png" alt="Button Image">
+                <button type="submit" class="addBtn">Add</button>
+            </div>
+        </form>
+
+        <ul>
+            
+        </ul>
+    </section>
+   
+    <script src="./script.js"></script>
+
+</body>
+</html>
